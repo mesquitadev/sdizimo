@@ -12,3 +12,4 @@ sdizimo-back/media/cache/
 sdizimo-back/staticfiles/
 sdizimo-back/media/*
 !sdizimo-back/media/.gitkeep
+orca.yaml
